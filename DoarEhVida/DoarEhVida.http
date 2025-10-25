@@ -1,0 +1,6 @@
+@DoarEhVida_HostAddress = http://localhost:5258
+
+GET {{DoarEhVida_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
